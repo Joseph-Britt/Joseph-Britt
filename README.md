@@ -1,5 +1,5 @@
 ## Portfolio Website
-![https://joseph-britt.wixsite.com/portfolio](https://joseph-britt.wixsite.com/portfolio)
+[https://joseph-britt.wixsite.com/portfolio](https://joseph-britt.wixsite.com/portfolio)
 
 ## Project Spotlight
 | Project & Repo | Description | Contributions/Learning | Images | Website |
